@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://adreann.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-adreann.github.io-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" /></a>
+  <a href="https://adreann.github.io/Adrian-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Adrian%20Portfolio-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" /></a>
   <a href="https://adreann.github.io/free-aim-training/"><img src="https://img.shields.io/badge/Play-Free%20Aim%20Training-ffd166?style=for-the-badge&labelColor=0d1024" alt="Free Aim Training" /></a>
   <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20roles-6c5ce7?style=for-the-badge&labelColor=0d1024" alt="Open to internships and junior roles" />
 </p>
@@ -43,10 +43,11 @@ I like building modern, user-friendly web apps and solving real problems with co
 | Project | What it is | Built with |
 | --- | --- | --- |
 | 🎯 **[Free Aim Training](https://github.com/adreann/free-aim-training)** · [live](https://adreann.github.io/free-aim-training/) | Browser aim trainer for a quick warm-up before you queue: six drills (Gridshot, Tracking, Flick Shot and more), stats, ranks and a crosshair editor. No install. | Vanilla JS, Canvas |
-| 🌌 **[Portfolio](https://github.com/adreann/portfolio)** · [live](https://adreann.github.io/portfolio/) | My personal site — an animated galaxy landing page with my projects, skills and certifications. | HTML, CSS, JavaScript, jQuery |
+| 🌌 **[Adrian Portfolio](https://github.com/adreann/Adrian-Portfolio)** · [live](https://adreann.github.io/Adrian-Portfolio/) | My current portfolio site: projects, skills, certifications and contact, with scroll animations. | HTML, CSS, JavaScript, GSAP |
+| 🪐 **[My Old Portfolio Design](https://github.com/adreann/My-Old-Portfolio-Design)** · [live](https://adreann.github.io/My-Old-Portfolio-Design/) | My earlier portfolio with an animated galaxy landing page. | HTML, CSS, JavaScript, jQuery |
 
 ### `// contact.channel`
 
-Open to **internships** and **junior software engineer** roles — the best way to reach me is through my [portfolio](https://adreann.github.io/portfolio/).
+Open to **internships** and **junior software engineer** roles — the best way to reach me is through my [portfolio](https://adreann.github.io/Adrian-Portfolio/).
 
 <p align="center"><sub>best viewed with the lights off ✦</sub></p>
