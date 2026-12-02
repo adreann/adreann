@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#0d1024"/>
+      <stop offset="65%" stop-color="#05060f"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="30%" stop-color="#f5f3ff"/>
+      <stop offset="70%" stop-color="#29d3c7"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ffd166" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffd166"/>
+    </linearGradient>
+    <style>
+      .s{fill:#f5f3ff;animation:tw 4s ease-in-out infinite}
+      .g{fill:#29d3c7;font-family:'JetBrains Mono',Consolas,monospace;opacity:.45;animation:tw 5s ease-in-out infinite}
+      .d1{animation-delay:-1s}.d2{animation-delay:-2s}.d3{animation-delay:-3s}
+      @keyframes tw{0%,100%{opacity:.25}50%{opacity:.95}}
+      .shoot{animation:shoot 7s linear infinite}
+      @keyframes shoot{0%{transform:translate(0,0);opacity:0}4%{opacity:1}14%{transform:translate(520px,260px);opacity:0}100%{transform:translate(520px,260px);opacity:0}}
+      .eyebrow{font:600 15px 'JetBrains Mono',Consolas,monospace;letter-spacing:4px;fill:#29d3c7}
+      .title{font:700 58px 'Space Grotesk','Segoe UI',Arial,sans-serif;fill:url(#title)}
+      .tag{font:400 21px 'Space Grotesk','Segoe UI',Arial,sans-serif;fill:#9d9bc2}
+      .cur{fill:#29d3c7;animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){.s,.g,.cur,.shoot{animation:none}.shoot{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <g>
+    <circle class="s" cx="60" cy="40" r="1.2"/><circle class="s d1" cx="140" cy="210" r="1.6"/>
+    <circle class="s d2" cx="230" cy="90" r="1"/><circle class="s d3" cx="310" cy="260" r="1.4"/>
+    <circle class="s" cx="390" cy="30" r="1.1"/><circle class="s d2" cx="470" cy="275" r="1.3"/>
+    <circle class="s d1" cx="760" cy="25" r="1.5"/><circle class="s d3" cx="840" cy="270" r="1"/>
+    <circle class="s" cx="930" cy="60" r="1.3"/><circle class="s d1" cx="1010" cy="230" r="1.7"/>
+    <circle class="s d2" cx="1090" cy="40" r="1.1"/><circle class="s d3" cx="1150" cy="150" r="1.4"/>
+    <circle class="s d1" cx="40" cy="150" r="1"/><circle class="s d3" cx="1170" cy="270" r="1.2"/>
+    <circle class="s d2" cx="620" cy="285" r="1.1"/><circle class="s" cx="560" cy="18" r="1"/>
+    <text class="g" x="100" y="120" font-size="16">{</text>
+    <text class="g d2" x="1060" y="120" font-size="18">}</text>
+    <text class="g d1" x="200" y="285" font-size="14">0</text>
+    <text class="g d3" x="980" y="285" font-size="14">1</text>
+  </g>
+
+  <g class="shoot">
+    <line x1="80" y1="-20" x2="160" y2="20" stroke="url(#trail)" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text class="eyebrow" x="600" y="100" text-anchor="middle"><tspan fill="#9d9bc2">// </tspan>SYSTEM.ONLINE</text>
+  <text class="title" x="600" y="170" text-anchor="middle">Hi, I'm Adrian</text>
+  <text class="tag" x="600" y="215" text-anchor="middle">Aspiring Software Engineer · building things for the web</text>
+</svg>
