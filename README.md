@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://adreann.github.io/Adrian-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Adrian%20Portfolio-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" /></a>
   <a href="https://adreann.github.io/free-aim-training/"><img src="https://img.shields.io/badge/Play-Free%20Aim%20Training-ffd166?style=for-the-badge&labelColor=0d1024" alt="Free Aim Training" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Junior%20roles-6c5ce7?style=for-the-badge&labelColor=0d1024" alt="Open to internships and junior roles" />
+  <a href="https://wa.link/icdp6r"><img src="https://img.shields.io/badge/openToWork-true-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1024" alt="openToWork: true — message me on WhatsApp" /></a>
 </p>
 
 ### `// whoami`
