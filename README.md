@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://adreann.github.io/Adrian-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Adrian%20Portfolio-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" /></a>
-  <a href="https://adreann.github.io/free-aim-training/"><img src="https://img.shields.io/badge/Play-Free%20Aim%20Training-ffd166?style=for-the-badge&labelColor=0d1024" alt="Free Aim Training" /></a>
-  <a href="https://wa.link/icdp6r"><img src="https://img.shields.io/badge/openToWork-true-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1024" alt="openToWork: true — message me on WhatsApp" /></a>
+  <a href="https://adreann.github.io/Adrian-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Adrian%20Portfolio-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" target="_blank"/></a>
+  <a href="https://adreann.github.io/free-aim-training/"><img src="https://img.shields.io/badge/Play-Free%20Aim%20Training-ffd166?style=for-the-badge&labelColor=0d1024" alt="Free Aim Training" target="_blank"/></a>   
+  <a href="https://wa.link/icdp6r"><img src="https://img.shields.io/badge/openToWork-true-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1024" alt="openToWork: true — message me on WhatsApp" target="_blank"/></a>
 </p>
 
 ### `// whoami`
