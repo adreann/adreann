@@ -15,7 +15,7 @@ I like building modern, user-friendly web apps and solving real problems with co
 
 - 🛠️ Mostly working with **PHP, JavaScript, MySQL** and responsive front-ends
 - 🌱 Currently leveling up in **C# / ASP.NET, Python, Kotlin and Flutter**
-- 🎯 Latest build: a browser aim trainer in vanilla JS + Canvas
+- ☕ Latest build: a premium coffee shop landing page, designed in Figma and animated with GSAP ScrollTrigger
 - 🏋️ Off the keyboard: at the gym
 
 ### `// skills.stack`
@@ -42,6 +42,7 @@ I like building modern, user-friendly web apps and solving real problems with co
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| ☕ **[OnzCoffee](https://github.com/adreann/onzcoffee)** · [live](https://adreann.github.io/onzcoffee/) | Landing page for a concept coffee roaster: a cinematic hero with hover depth, a drink slider you can drag or swipe, and scroll-triggered text animations on every section. | Figma, JavaScript, GSAP, ScrollTrigger |
 | 🎯 **[Free Aim Training](https://github.com/adreann/free-aim-training)** · [live](https://adreann.github.io/free-aim-training/) | Browser aim trainer for a quick warm-up before you queue: six drills (Gridshot, Tracking, Flick Shot and more), stats, ranks and a crosshair editor. No install. | Vanilla JS, Canvas |
 | 🌌 **[Adrian Portfolio](https://github.com/adreann/Adrian-Portfolio)** · [live](https://adreann.github.io/Adrian-Portfolio/) | My current portfolio site: projects, skills, certifications and contact, with scroll animations. | HTML, CSS, JavaScript, GSAP |
 | 🪐 **[My Old Portfolio Design](https://github.com/adreann/My-Old-Portfolio-Design)** · [live](https://adreann.github.io/My-Old-Portfolio-Design/) | My earlier portfolio with an animated galaxy landing page. | HTML, CSS, JavaScript, jQuery |
