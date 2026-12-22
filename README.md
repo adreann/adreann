@@ -1,54 +1,79 @@
-<p align="center">
-  <img src="./banner.svg" alt="Hi, I'm Adrian — Aspiring Software Engineer" width="100%" />
-</p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adreann/adreann/main/assets/banner-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/adreann/adreann/main/assets/banner-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adreann/adreann/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/adreann/adreann/main/assets/banner-light.svg" alt="Adrian, software engineer in Selangor, Malaysia. Open to work." width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://adreann.github.io/Adrian-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-Adrian%20Portfolio-29d3c7?style=for-the-badge&logo=githubpages&logoColor=white&labelColor=0d1024" alt="Portfolio" target="_blank"/></a>
-  <a href="https://adreann.github.io/free-aim-training/"><img src="https://img.shields.io/badge/Play-Free%20Aim%20Training-ffd166?style=for-the-badge&labelColor=0d1024" alt="Free Aim Training" target="_blank"/></a>   
-  <a href="https://wa.link/icdp6r"><img src="https://img.shields.io/badge/openToWork-true-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0d1024" alt="openToWork: true — message me on WhatsApp" target="_blank"/></a>
-</p>
+I'm **Muhammad Aqiff Adrian**. I design and build websites and web apps, and I run [ADIM Studio](https://adreann.github.io/adim-studio-website/), a small web design studio for Malaysian businesses. I learn best by building, so most of what I know is somewhere below.
 
-### `// whoami`
+I'm open to **internships** and **junior software engineer** roles.
 
-I'm **Muhammad Aqiff Adrian**, an aspiring Software Engineer who believes in getting things done.
-I like building modern, user-friendly web apps and solving real problems with code — and I learn best by building.
+**[Portfolio](https://adreann.github.io/Adrian-Portfolio/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/muhammad-aqiff-adrian-206447228/)** &nbsp;·&nbsp; **[WhatsApp](https://wa.link/icdp6r)**
 
-- 🛠️ Mostly working with **PHP, JavaScript, MySQL** and responsive front-ends
-- 🌱 Currently leveling up in **C# / ASP.NET, Python, Kotlin and Flutter**
-- ☕ Latest build: a premium coffee shop landing page, designed in Figma and animated with GSAP ScrollTrigger
-- 🏋️ Off the keyboard: at the gym
+## Work you can open
 
-### `// skills.stack`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adreann.github.io/adim-studio-website/"><img src="assets/adim.jpg" alt="ADIM Studio screenshot" width="100%"></a>
+      <h3>ADIM Studio</h3>
+      <p>The website of my web design studio. One real-time 3D scene: scroll and the camera drops from a rooftop sign to the shop below as evening falls.</p>
+      <p><sub>React, TypeScript, Three.js, GSAP</sub></p>
+      <p><a href="https://adreann.github.io/adim-studio-website/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/adim-studio-website">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://site-doctor-aouh.onrender.com/"><img src="assets/doctor.jpg" alt="Site Doctor screenshot" width="100%"></a>
+      <h3>Site Doctor</h3>
+      <p>A free website check-up for Malaysian small businesses. 17 checks, a score, and a to-do list in plain English.</p>
+      <p><sub>Python, JavaScript, Gemini API</sub></p>
+      <p><a href="https://site-doctor-aouh.onrender.com/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/site-doctor">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adreann.github.io/onzcoffee/"><img src="assets/onz.jpg" alt="OnzCoffee screenshot" width="100%"></a>
+      <h3>OnzCoffee</h3>
+      <p>A landing page for a concept coffee roaster, designed in Figma, with a drink slider you can drag or swipe.</p>
+      <p><sub>HTML, CSS, JavaScript, GSAP</sub></p>
+      <p><a href="https://adreann.github.io/onzcoffee/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/onzcoffee">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://adreann.github.io/finance-tracker/"><img src="assets/finance.jpg" alt="Finance Tracker screenshot" width="100%"></a>
+      <h3>Finance Tracker</h3>
+      <p>Spending, savings, budgets and debts, saved in your own browser. No account needed.</p>
+      <p><sub>HTML, CSS, JavaScript, GSAP</sub></p>
+      <p><a href="https://adreann.github.io/finance-tracker/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/finance-tracker">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adreann.github.io/space-galaxy/"><img src="assets/galaxy.jpg" alt="Space Galaxy screenshot" width="100%"></a>
+      <h3>Space Galaxy</h3>
+      <p>A 3D solar system inside a spiral galaxy. Drag to fly around and hover a planet for its name.</p>
+      <p><sub>Three.js, WebGL</sub></p>
+      <p><a href="https://adreann.github.io/space-galaxy/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/space-galaxy">Code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://adreann.github.io/free-aim-training/"><img src="assets/aim.jpg" alt="Free Aim Training screenshot" width="100%"></a>
+      <h3>Free Aim Training</h3>
+      <p>An aim trainer that runs in the browser: six drills, stats, ranks and a crosshair editor.</p>
+      <p><sub>JavaScript, Canvas, Web Audio</sub></p>
+      <p><a href="https://adreann.github.io/free-aim-training/"><b>Open it</b></a> &nbsp;·&nbsp; <a href="https://github.com/adreann/free-aim-training">Code</a></p>
+    </td>
+  </tr>
+</table>
 
-**Core**
+My PHP, C# and Kotlin projects are on [my portfolio](https://adreann.github.io/Adrian-Portfolio/), including a school results system, an online shop and a student app for Android.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,bootstrap,jquery&theme=dark" alt="PHP, MySQL, JavaScript, HTML, CSS, Bootstrap, jQuery" />
-</p>
+## What I work with
 
-**Familiar with**
+<table>
+  <tr><td><b>Front end</b></td><td>JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Bootstrap</td></tr>
+  <tr><td><b>Motion and 3D</b></td><td>GSAP, ScrollTrigger, Three.js</td></tr>
+  <tr><td><b>Back end</b></td><td>PHP, MySQL, Python, C# and ASP.NET</td></tr>
+  <tr><td><b>Mobile</b></td><td>Kotlin, Flutter</td></tr>
+  <tr><td><b>Tools</b></td><td>Git, GitHub, Figma, VS Code</td></tr>
+</table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,kotlin,flutter&theme=dark" alt="C#, .NET, Python, Kotlin, Flutter" />
-</p>
-
-**Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
-</p>
-
-### `// projects.log`
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| ☕ **[OnzCoffee](https://github.com/adreann/onzcoffee)** · [live](https://adreann.github.io/onzcoffee/) | Landing page for a concept coffee roaster: a cinematic hero with hover depth, a drink slider you can drag or swipe, and scroll-triggered text animations on every section. | Figma, JavaScript, GSAP, ScrollTrigger |
-| 🎯 **[Free Aim Training](https://github.com/adreann/free-aim-training)** · [live](https://adreann.github.io/free-aim-training/) | Browser aim trainer for a quick warm-up before you queue: six drills (Gridshot, Tracking, Flick Shot and more), stats, ranks and a crosshair editor. No install. | Vanilla JS, Canvas |
-| 🌌 **[Adrian Portfolio](https://github.com/adreann/Adrian-Portfolio)** · [live](https://adreann.github.io/Adrian-Portfolio/) | My current portfolio site: projects, skills, certifications and contact, with scroll animations. | HTML, CSS, JavaScript, GSAP |
-| 🪐 **[My Old Portfolio Design](https://github.com/adreann/My-Old-Portfolio-Design)** · [live](https://adreann.github.io/My-Old-Portfolio-Design/) | My earlier portfolio with an animated galaxy landing page. | HTML, CSS, JavaScript, jQuery |
-
-### `// contact.channel`
-
-Open to **internships** and **junior software engineer** roles — the best way to reach me is through my [portfolio](https://adreann.github.io/Adrian-Portfolio/).
-
-<p align="center"><sub>best viewed with the lights off ✦</sub></p>
+When I'm away from the keyboard, I'm at the gym.
